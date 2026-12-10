@@ -3,7 +3,7 @@
 ## Paper
 - SMAGA
 - PICA
-- MGMAvatar
+- MPMAvatar
 - DAMA
 
 ## Phasen
