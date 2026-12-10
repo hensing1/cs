@@ -1,10 +1,10 @@
+![[Visual_Computing_PG_Sem_Lab_WS_26_V2_938da6b7e7.pdf]]
+
 ## Paper
-### SMAGA
-Paper: https://openreview.net/pdf?id=2A3Q2EtGTF
-
-**Related work**
-[GART: Gaussian Articulated Template Models](https://arxiv.org/pdf/2311.16099)
-
+- SMAGA
+- PICA
+- MGMAvatar
+- DAMA
 
 ## Phasen
 

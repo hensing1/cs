@@ -16,3 +16,11 @@ Secondary Motions: cloth dynamics
 - Moon et al. 2024: Expressive whole-body 3D Gaussian Avatar
 - Qian et al. 2024: GaussianAvatars
 
+-> rely on "parametric template models" (naked body shape)
+
+Contribution:
+- template-free initialization
+	- no naked-body templates
+- Bewegungen vorhersagen durch Bewegungsgraph und finite Elemente
+- benötigt nur monokulare Videos
+
