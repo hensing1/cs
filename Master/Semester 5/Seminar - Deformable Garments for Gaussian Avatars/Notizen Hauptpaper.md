@@ -10,6 +10,9 @@ Graph Neural Network (GNN) für Physiksimulation
 ### References
 - GNN
 	- Grigorev et al. – HOOD: Hierarchical graphs for generalized modelling of clothing dynamics, 2023
+- 3DGS-based Human Avatars
+	- Waczyńska et al. – GaMeS: Mesh-based adapting and modification of Gaussian Splatting, 2024
+	- Xie et al. – PhysGaussian: Physics-integrated 3D Gaussians for generative dynamics, 2023
 
 
 ## MPMAvatar
